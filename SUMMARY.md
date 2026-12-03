@@ -43,6 +43,9 @@
 * [Configurar SSH en Switch](articulos/configurar-ssh-en-switch.md)
 * [Instalación Lazyvim en nvim + Plugin LSP (Debian)](articulos/instalacion-lazyvim-en-nvim-+-plugin-lsp-debian.md)
 * [Reconstrucción video en red: blob, HLS, DASH](articulos/reconstruccion-video-en-red-blob-hls-dash.md)
+* [Tecnología mDNS](articulos/tecnologia-mdns.md)
+* [Método QUERY de HTTP](articulos/metodo-query-de-http.md)
+* [Arquitectura LAB (Hacking Ético)](articulos/arquitectura-lab-hacking-etico.md)
 
 ## PROYECTOS
 
@@ -68,6 +71,9 @@
 * [Bypass UAC (Windows)](windows/bypass-uac-windows.md)
 * [Comandos PowerShell Windows](windows/comandos-powershell-windows.md)
 * [Solución Ping Windows](windows/solucion-ping-windows.md)
+* [RubberDucky + Keylogger](windows/rubberducky-+-keylogger.md)
+* [Malware Educativo Discord RAT](windows/malware-educativo-discord-rat.md)
+* [Bypass Login Windows](windows/bypass-login-windows.md)
 
 ## Proyectos con una Raspberry Pi
 
