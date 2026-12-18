@@ -434,6 +434,14 @@
   * [KeyCroc](herramientas-tecnicas/badusb/keycroc.md)
   * [Rubber Ducky](herramientas-tecnicas/badusb/rubber-ducky.md)
   * [USB AutoRun](herramientas-tecnicas/badusb/usb-autorun.md)
+* [Hardware Hacking](herramientas-tecnicas/badusb-1/README.md)
+  * [BadUSB RaspberryPi Pico](herramientas-tecnicas/badusb-1/digispark-usb-ninja-funcion.md)
+  * [Detector APs físicos](herramientas-tecnicas/badusb-1/detector-aps-fisicos.md)
+  * [EvilCrow Keyboard ESP32 Pico](herramientas-tecnicas/badusb-1/evilcrow-keyboard-esp32-pico.md)
+  * [EvilDuck](herramientas-tecnicas/badusb-1/evilduck.md)
+  * [Gadget Marauder](herramientas-tecnicas/badusb-1/gadget-marauder.md)
+  * [RubberDucky Digispark](herramientas-tecnicas/badusb-1/rubberducky-digispark.md)
+  * [Xiao WiFi Analyzer](herramientas-tecnicas/badusb-1/xiao-wifi-analyzer.md)
 * [Hacking Impresoras](herramientas-tecnicas/hacking-impresoras/README.md)
   * [Documentación Hacking Impresoras](herramientas-tecnicas/hacking-impresoras/documentacion-hacking-impresoras.md)
 * [Hacking ActiveDirectory](herramientas-tecnicas/hacking-activedirectory/README.md)
@@ -967,7 +975,7 @@
   * [CTF Acmesupport Hard](ctf/ctfs/ctf-acmesupport-hard.md)
   * [CTF Noctis Intermediate](ctf/ctfs/ctf-noctis-intermediate.md)
 
-## Conceptos de Ciberseguridad en Hacking Ético
+## <i class="fa-user-hoodie">:user-hoodie:</i> Conceptos de Ciberseguridad en Hacking Ético
 
 * [Contenido...](conceptos-de-ciberseguridad-en-hacking-etico/contenido.../README.md)
   * [Teoría Hacking Ético](conceptos-de-ciberseguridad-en-hacking-etico/contenido.../teoria-hacking-etico/README.md)
@@ -1098,7 +1106,7 @@
     * [Pesidious (Mutaciones con Deep Learning)](conceptos-de-ciberseguridad-en-hacking-etico/contenido.../machine-learning-aplicado-a-hacking/pesidious-mutaciones-con-deep-learning.md)
     * [Ingeniería Social - Deep fake](conceptos-de-ciberseguridad-en-hacking-etico/contenido.../machine-learning-aplicado-a-hacking/ingenieria-social-deep-fake.md)
 
-## ciberseguridad avanzada hacking ético
+## <i class="fa-rectangle-code">:rectangle-code:</i> ciberseguridad avanzada hacking ético
 
 * [Contenido...](ciberseguridad-avanzada-hacking-etico/contenido.../README.md)
   * [Entorno de aprendizaje](ciberseguridad-avanzada-hacking-etico/contenido.../entorno-de-aprendizaje/README.md)
